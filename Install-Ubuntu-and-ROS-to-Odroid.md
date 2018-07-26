@@ -1,4 +1,4 @@
-Installation Ubuntu
+# Installation Ubuntu
 - How to flash memory using the ubuntu image
   http://odroid.com/dokuwiki/doku.php?id=en:odroid_flashing_tools
   Download Etcher
